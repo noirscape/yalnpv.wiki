@@ -70,6 +70,7 @@ Change description to a short line describing your graphics pack. Also take note
 Now use Ctrl-F and go to the replace tab. Enter `SECXX` in the "search for" line and in the "replace with" line enter SEC and increment the current number SEC is at by one. Example:
 
 SEC is currently at 20. If I would add my graphics pack to it, I would do it like this:
+
     search for: SECXX
     replace with: SEC21
 
